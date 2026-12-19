@@ -4,6 +4,11 @@ All notable changes to the AdvisorPPC plugin are documented here. The hosted
 connector is continuously deployed and versioned separately; entries here cover
 the plugin manifest and bundled skills.
 
+## [0.3.10] - 2026-12-19
+
+- Listing icon: the icon in the manifest folder is now a sharp render of the
+  AdvisorPPC hexagon mark at 1024 px.
+
 ## [0.3.9] - 2026-12-12
 
 - Listing icon: the listing icon moved into the manifest folder, where the
